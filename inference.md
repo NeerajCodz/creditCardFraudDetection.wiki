@@ -16,10 +16,8 @@ After training, models are deployed for real-time inference—predicting fraud o
 
 ### Deployment Flow
 
----
-IMAGE:
-A detailed flowchart showing the inference pipeline: 1) User submits transaction data through frontend, 2) API receives JSON payload, 3) Feature preprocessing (encoding, scaling), 4) Three parallel paths to Decision Tree, Random Forest, and XGBoost models, 5) Each returns prediction (0/1), 6) Consensus logic (50/60 rule) aggregates predictions, 7) Final classification (SUCCESS/FAIL/UNCERTAIN) returned to frontend. Use arrows to show data flow, include timing annotations, and use green for success paths, red for fail paths, and yellow for uncertain paths.
----
+![unnamed](https://github.com/user-attachments/assets/526eacb6-128c-4512-928f-fe736c61057a)
+
 
 ### Component Breakdown
 
