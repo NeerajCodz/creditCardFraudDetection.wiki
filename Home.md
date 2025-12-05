@@ -39,34 +39,34 @@ This wiki provides complete technical documentation, performance analysis, imple
 
 ## Wiki Navigation
 
-### 1. [Introduction & Project Context](wiki-1-introduction)
+### 1. [Introduction & Project Context](home)
 Overview of fraud detection challenges, project motivation, and system architecture
 
-### 2. [Problem Statement & Solution Design](wiki-2-problem-solution)
+### 2. [Problem Statement & Solution Design](problem)
 Deep dive into the fraud detection problem, dataset characteristics, and solution approach
 
-### 3. [Machine Learning Algorithms](wiki-3-algorithms)
+### 3. [Machine Learning Algorithms](algorithms)
 Detailed explanation of Decision Trees, Random Forests, and XGBoost implementations
 
-### 4. [Training Process & Statistics](wiki-4-training-stats)
+### 4. [Training Process & Statistics](training)
 Complete training methodology, hyperparameters, and resource utilization analysis
 
-### 5. [Model Performance & Metrics](wiki-5-performance-metrics)
+### 5. [Model Performance & Metrics](metrics)
 Comprehensive evaluation of accuracy, precision, recall, F1-score, ROC-AUC, and PR-AUC
 
-### 6. [Inference System & 50/60 Rule](wiki-6-inference-system)
+### 6. [Inference System & 50/60 Rule](inference)
 Understanding SUCCESS, FAIL, and UNCERTAIN classifications with threshold logic
 
-### 7. [Backend Implementation (HuggingFace)](wiki-7-backend-implementation)
+### 7. [Backend Implementation (HuggingFace)](backend)
 Python FastAPI server architecture, model loading, and API endpoints
 
-### 8. [Frontend Application (Vercel)](wiki-8-frontend-implementation)
+### 8. [Frontend Application (Vercel)](frontend)
 React-based user interface, API integration, and deployment strategy
 
-### 9. [System Integration & Workflow](wiki-9-system-workflow)
+### 9. [System Integration & Workflow](workflow)
 End-to-end transaction processing flow and overall system architecture
 
-### 10. [Future Enhancements & Roadmap](wiki-10-future-roadmap)
+### 10. [Future Enhancements & Roadmap](future)
 Planned improvements, scalability considerations, and research directions
 
 ---
@@ -144,4 +144,4 @@ Repository: github.com/NeerajCodz/creditCardFraudDetection
 
 ---
 
-**Next**: Begin with [Introduction & Project Context →](wiki-1-introduction)
+**Next**: Begin with [Introduction & Project Context →](home)
