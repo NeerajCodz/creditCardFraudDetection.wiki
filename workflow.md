@@ -12,12 +12,7 @@ This page documents the end-to-end workflow, showing how all components—fronte
 
 ## High-Level System Architecture
 
----
-IMAGE:
-A comprehensive system architecture diagram showing: 1) User at computer/mobile, 2) Vercel frontend (React/Next.js) with transaction form, 3) HTTPS requests to Hugging Face Spaces, 4) Backend server with FastAPI processing pipeline, 5) Three ML models running in parallel (Decision Tree, Random Forest, XGBoost), 6) Consensus logic applying 50/60 rule, 7) Response flow back to frontend with SUCCESS/FAIL/UNCERTAIN classification, 8) Visual result display to user. Use different colors for each layer: blue for frontend, green for backend, orange for models, purple for classification logic. Include timing annotations and data flow arrows.
----
-
----
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/1355e992-7c37-41f7-bca3-dff5aa97ef21" />
 
 ## Detailed Workflow Steps
 
